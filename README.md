@@ -1,33 +1,51 @@
+
 # Lumarachi Language Documentation
 
 ## About the Project
 
-This project documents and analyses Lumarachi, a language spoken in Butula Sub-county, Busia County, Kenya.
+This repository documents selected linguistic features of Lumarachi, a language variety spoken in Butula Sub-county, Busia County, Kenya.
 
-The aim is to develop an organised linguistic resource covering vocabulary, morphology, syntax, sentence structure and language use.
+The project aims to record, describe and analyse aspects of Lumarachi grammar, with particular attention to its verbal morphology and syntax.
 
-## Project Areas
+The documentation is based on native-speaker knowledge, elicitation and grammatical judgements. It is an ongoing project, and the descriptions will be refined as additional data are collected.
 
-- **Vocabulary:** Lumarachi words, meanings and English equivalents.
-- **Morphology:** Word formation, verb forms and grammatical markers.
-- **Syntax:** Sentence structure and grammatical relationships.
-- **Translation:** Lumarachi sentences with English translations.
-- **Linguistic Annotation:** Structured analysis of language data.
+## Research Areas
+
+The project currently explores:
+
+- Verb morphology
+- Tense and aspect
+- Person and number marking
+- Habitual and progressive constructions
+- Word order and sentence structure
+- Information structure and emphasis
+
+## Current Documentation
+
+### Verb Morphology
+
+A preliminary sample examining selected Lumarachi verbs and their tense-aspect constructions.
+
+See: [Lumarachi Verb Morphology](verb-morphology.md)
 
 ## Research Approach
 
-The project draws on linguistic knowledge and language examples, with attention to accurate representation of Lumarachi forms and meanings.
+The project distinguishes between:
 
-## Project Goals
+1. Attested linguistic data.
+2. Observed patterns in the data.
+3. Preliminary hypotheses requiring further investigation.
 
-- Contribute to the documentation of an underrepresented African language.
-- Develop structured language data for research and educational use.
-- Explore opportunities for African language representation in digital resources and AI technologies.
+This distinction helps ensure that grammatical descriptions remain grounded in documented evidence.
 
-## Languages
+## About the Researcher
 
-Lumarachi | English
+This project is developed by a linguist and native speaker of Lumarachi with an academic background in linguistics and extensive experience in language teaching.
 
----
+The project contributes to the documentation of African languages and the development of linguistic resources that may support future language technology and natural language processing research.
 
-*This is an ongoing documentation project. Content will be expanded and refined as the work progresses.*
+## Project Status
+
+**Ongoing.**
+
+Additional data, grammatical descriptions and analyses will be added progressively.
