@@ -1,83 +1,92 @@
-  # Lumarachi Verb Morphology
+
+# Lumarachi Verb Morphology: A Preliminary Sample
 
 ## 1. Introduction
 
-This document records selected features of verb morphology in Lumarachi, a language spoken in Butula Sub-county, Busia County, Kenya.
+This document presents a preliminary description of selected verb forms in Lumarachi, a variety spoken in Butula Sub-county, Busia County, Kenya.
 
-The focus is on verb formation, tense, aspect, habitual marking and the expression of movement. The examples are based on native-speaker linguistic knowledge and will be expanded as further data is documented and analysed.
+The initial sample examines three verbs:
 
-## 2. The Habitual Marker -nga
+- **Lia** – eat
+- **Kona** – sleep
+- **Kula** – buy
 
-The suffix **-nga** is used to express habitual or repeated actions. It indicates that an action occurs regularly or is characteristic of a particular subject.
+The purpose is to document selected tense and aspect distinctions and identify patterns for further investigation. This is an ongoing documentation project; the forms and analyses will be expanded as additional data are collected.
 
-Examples:
+## 2. Selected First-Person Singular Forms
 
-| Lumarachi form | English meaning | Morphological observation |
+The following table presents present-tense forms currently documented for the first-person singular.
+
+| Verb | Lumarachi form | English gloss |
 |---|---|---|
-| Nzekhanga | I usually laugh / I am laughing | Verb form with habitual marker -nga |
-| Nziitsanga | I usually go / I am usually going | Verb form with habitual marker -nga |
+| Lia (eat) | Ndia | I am eating |
+| Kona (sleep) | Ngona | I am sleeping |
+| Kula (buy) | Ngula | I am buying |
 
-The precise interpretation depends on context. Further examples will help establish the full range of meanings and uses of this suffix.
+These examples provide an initial basis for investigating the expression of first-person singular forms across different verbs.
 
-## 3. Verb Forms and Temporal Reference
+The forms show different initial segments: *nd-* in *Ndia* and *ng-* in *Ngona* and *Ngula*. Their morphological relationship requires further investigation.
 
-Lumarachi uses different verb forms to express temporal reference.
+## 3. Past Progressive
 
-The following examples illustrate some distinctions:
+The following forms express actions that were in progress in the past.
 
-| Lumarachi form | English meaning | Observation |
+| Verb | Lumarachi form | English gloss |
 |---|---|---|
-| Ndatsekhere | I laughed | Past event; can stand independently |
-| Ndakhakula | I have bought | Completed action |
-| Ndaakula | I bought (in the remote past) | Remote past reference |
+| Lia (eat) | Ndali nditsanga | I was eating |
+| Kona (sleep) | Ndali ngonanga | I was sleeping |
+| Kula (buy) | Ndali ngulanga | I was buying |
 
-These examples suggest distinctions in how completed events and temporal distance are expressed.
+## 4. Past Habitual
 
-Further investigation is needed to establish the complete tense and aspect system.
+The following forms express actions that were performed habitually in the past.
 
-## 4. Verbs of Movement: -itsa and -tsia
-
-The verbs **itsa** (come) and **tsia** (go) provide useful examples of how movement is expressed in Lumarachi.
-
-Examples:
-
-| Lumarachi form | English meaning | Observation |
+| Verb | Lumarachi form | English gloss |
 |---|---|---|
-| Nzitsa | I am coming right away | Indicates immediate movement towards the speaker or reference point |
-| Nziitsa | I am coming (emphatic form) | Vowel lengthening contributes emphasis |
-| Nziitsanga | I usually go / I am usually going | Habitual form |
- 
-The distinction between coming and going is particularly important in understanding movement and perspective in Lumarachi.
+| Lia (eat) | Ndaalitsanga | I used to eat |
+| Kona (sleep) | Ndaakonanga | I used to sleep |
+| Kula (buy) | Ndaakulanga | I used to buy |
 
-## 5. Temporal Expressions
+## 5. Future Progressive
 
-Some temporal expressions associated with verb interpretation include:
+The following forms express actions expected to be in progress in the future.
 
-| Lumarachi expression | English meaning |
-|---|---|
-| Ndaakulire | Yesterday |
-| Ngulire | Today |
+| Verb | Lumarachi form | English gloss |
+|---|---|---|
+| Lia (eat) | Ndalitsanga | I will be eating |
+| Kona (sleep) | Ndakonanga / Ndalakonanga | I will be sleeping |
+| Kula (buy) | Ndakulanga / Ndalakulanga | I will be buying |
 
-These expressions provide additional temporal context for interpreting verb forms.
+The forms shown are based on the currently documented examples. The relationship between the alternative forms requires further investigation.
 
-## 6. Areas for Further Investigation
+## 6. Preliminary Observations
 
-Further documentation will examine:
+Several areas merit further investigation:
 
-- The structure of Lumarachi verb stems.
-- Subject and object markers.
-- Tense and aspect distinctions.
-- The distribution and meaning of the habitual suffix -nga.
-- Vowel length and its grammatical or pragmatic functions.
-- Negation and interrogative verb forms.
-- The relationship between temporal expressions and verb forms.
+1. **Tense and aspect:** The documented forms distinguish present, past progressive, past habitual and future progressive meanings.
 
-## 7. Conclusion
+2. **The occurrence of -nga:** A recurring *-nga* sequence appears in several of the documented progressive and habitual forms. Its precise morphological status and distribution remain to be established.
 
-The examples documented here provide an initial account of selected features of Lumarachi verb morphology.
+3. **First-person singular marking:** The forms show differences in their initial segments. Further comparison is necessary before proposing a general rule for first-person marking.
 
-The project will continue to expand through systematic collection, analysis and verification of native-speaker language data.
+4. **Vowel length:** The past habitual examples contain long vowels in forms such as *Ndaalitsanga*, *Ndaakonanga* and *Ndaakulanga*. Further data will help establish the grammatical and phonological significance of this pattern.
 
----
+## 7. Scope and Further Research
 
-*This document is part of the ongoing Lumarachi Language Documentation project.*
+This is a preliminary sample rather than a complete account of Lumarachi verbal morphology.
+
+Further documentation will investigate:
+
+- Other persons and grammatical numbers.
+- Additional verb stems.
+- Present, past and future constructions.
+- Progressive and habitual aspect.
+- Negative constructions.
+- Morphological segmentation and the distribution of person markers.
+- The role of vowel length and other phonological processes.
+
+The descriptions will be revised as additional forms are elicited and verified.
+
+## 8. Data and Method
+
+The examples presented here are based on native-speaker elicitation and grammatical judgements. The documentation distinguishes attested forms from preliminary observations and hypotheses. No morphological analysis is treated as conclusive until supported by sufficient comparative data.
